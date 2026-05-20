@@ -1,0 +1,140 @@
+VANTAGE GROUP | WEEKLY BUSINESS REVIEW | Week Ending May 2, 2026
+Prepared by: FP&A | Distribution: CFO, CEO, CRO, VP Finance
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+HEADLINE
+
+  • PRIOR WEEK CARRYOVER — LARGEST VARIANCE: Week ending Apr 25 closed with
+    Net MRR of $148,000 vs. plan of $265,000 (miss of $117,000 / −44.2%),
+    driven by an anomalous Churned MRR spike of $312,000 — 53% above the
+    16-week median of $203,500. Total revenue for that week was $232,000 vs.
+    plan of $355,000 (miss of $123,000 / −34.6%). This week's numbers
+    recovered; the Apr 25 churn event is the dominant story this cycle and
+    root cause remains unconfirmed.
+
+  • Total weekly revenue for May 2: $389,000 vs. $385,000 plan (+$4,000 /
+    +1.0%) — on-plan, a beat driven by services outperformance; MRR in line.
+
+  • Membership: 25,196 vs. plan of 25,205 (−9, −0.0%) — effectively on plan.
+    Net new of +57 marks a rebound from last week's +37.
+
+  • Pipeline: $810,000 Verbal Commit (OPP-1008, Enterprise National) targets
+    May 16 close. Three Negotiation-stage groups (~$1.65M ACV combined) also
+    carry May 16 close dates. Two Proposal-stage deals flagged at risk by rep
+    (OPP-1003, ~$370K ACV).
+
+  • Primary risk this week is pipeline execution and the unresolved Apr 25
+    churn event — see Risks & Watch Items.
+
+
+REVENUE & ARR
+
+  • Net MRR (week): $290,000 vs. $290,000 plan ($0 / 0.0%). Exactly on plan.
+  • New MRR: $487,000 | Churned MRR: $197,000. New was $3,000 below plan;
+    churned was $3,000 favorable — the two offsets netted to zero. Churned MRR
+    is well within normal range ($185K–$228K) following last week's anomalous
+    $312,000 spike.
+  • Services revenue: $99,000 vs. implied plan of $95,000 (+$4,000 / +4.2%).
+    Above recent average; no unusual items noted in source data.
+  • Total weekly revenue: $389,000 vs. $385,000 plan (+$4,000 / +1.0%).
+  • ARR run-rate: [Not calculable from this export — confirm from FP&A model]
+
+
+MEMBERSHIP
+
+  • Total members (end of week): 25,196 vs. plan of 25,205 (−9, −0.0%).
+    Effectively on plan; the gap has held narrow across all 16 weeks.
+  • New members: 107 | Churned members: 50 | Net new: +57.
+  • New member adds of 107 are above the 16-week average (~99) and above last
+    week's 91, consistent with the stronger new MRR of $487,000.
+  • Churned members at 50 are within the normal weekly range (38–62 over prior
+    weeks). The Apr 25 MRR churn spike did not coincide with a proportionate
+    member count drop (54 churned members that week vs. 50 this week),
+    suggesting the Apr 25 event was ACV-weighted — a small number of
+    high-value members. Cohort identity and segment concentration should be
+    confirmed.
+  • Base health is stable: member count has grown every week across the full
+    16-week data set.
+
+
+PIPELINE
+
+  • OPP-1008 (Enterprise National Verbal Commit, 3 deals, ~$810,000 ACV):
+    verbal agreements in place, paperwork in transit, targeting May 16 close.
+    Highest-priority close in the near-term funnel.
+  • Negotiation stage carries three groups with May 16 close dates: OPP-1005
+    (Enterprise National, ~$680,000 ACV — stage label has a typo in CRM,
+    flagged below), OPP-1006 (Mid-Market West, ~$486,000 ACV, on track), and
+    OPP-1007 (Mid-Market East, ~$486,000 ACV). OPP-1007 rep notes indicate no
+    updates since April — flagged below.
+  • OPP-1003 (Enterprise East Proposal, 4 deals, ~$740,000 ACV, expected close
+    May 23): rep flagged 2 deals at risk due to procurement delay on the buyer
+    side. Most material near-term slip risk in the funnel.
+  • OPP-1004 (Enterprise West Proposal, 3 deals, ~$520,000 ACV, expected close
+    May 23): noted as "TBD — following up with champion." Needs qualification
+    update.
+  • OPP-1014 (Enterprise National Strategic Proposal, 2 deals, ~$480,000 ACV,
+    expected close May 30): C-level exec sponsor engaged; last CRM update
+    April 27. No stage advancement visible this week.
+  • Discovery volume is healthy: 51 deals across Enterprise East/West,
+    Mid-Market East/West, and SMB Pilot at ~$3.0M combined ACV.
+  • Closed Won: OPP-1012 (Enterprise East, ~$410,000 ACV) and OPP-1013
+    (Mid-Market West, ~$162,000 ACV) booked in prior weeks; both in onboarding.
+
+
+RISKS & WATCH ITEMS
+
+  • [DATA NOTE] Apr 25 churned MRR anomaly: Churned MRR of $312,000 was 53%
+    above the 16-week median and $102,000 above plan for that week. Total
+    revenue miss was $123,000. This week's churn returned to normal, suggesting
+    the Apr 25 spike was concentrated rather than a trend shift. No source
+    system note was logged for that week. Dollar impact: $123,000 revenue miss
+    for the week of Apr 25. Owner: FP&A / Billing Ops. Resolution date:
+    confirm cohort identity and cause by May 9.
+
+  • [WATCH] OPP-1003 procurement delay (Enterprise East Proposal, ~$740,000
+    ACV, May 23 close): 2 of 4 deals explicitly flagged at risk by rep due to
+    buyer-side procurement hold. Dollar impact: ~$370,000 ACV at risk if both
+    deals slip. Owner: Enterprise East AE / CRO. Resolution date: rep to
+    confirm revised timeline or escalation path by May 9.
+
+  • [WATCH] OPP-1007 no rep activity since April (Mid-Market East Negotiation,
+    ~$486,000 ACV, May 16 close): rep notes state no updates since April; last
+    CRM touch was April 30. Deal is at Negotiation with a near-term close date
+    and no evidence of active management. Dollar impact: ~$486,000 ACV at
+    execution risk. Owner: Mid-Market East AE / CRO. Resolution date: rep to
+    provide confirmed next step by May 4.
+
+  • [DATA NOTE] OPP-1010 missing close date (Mid-Market Discovery West, 15
+    deals, ~$525,000 ACV): expected_close_date is blank and champion not yet
+    identified per rep notes. Cannot be included in any near-term close
+    projection. Owner: Mid-Market West AE / Sales Ops. Resolution date:
+    close date and champion assigned by May 6.
+
+  • [DATA NOTE] OPP-1005 stage label typo: CRM shows "Negotation" (missing
+    'i'), which excludes this group from standard Negotiation pipeline
+    reporting. Dollar impact: ~$680,000 ACV understated in Negotiation stage
+    totals if automated reports filter on exact stage name. Owner: CRM admin /
+    Sales Ops. Resolution date: correct label by May 4.
+
+  • [DATA NOTE] Services revenue missing for week of Mar 7: billing system
+    export gap; $96,000 prior-week estimate was noted in source data but not
+    applied. Does not affect the current week's calculations. Owner: Billing
+    Ops. Resolution date: confirm and backfill the Mar 7 figure by May 9.
+
+
+NEXT WEEK FOCUS
+
+  • Investigate the Apr 25 churned MRR spike ($312,000 / $123,000 revenue
+    miss) — identify the member cohort, ACV concentration, and whether any
+    retention risk remains active in the current base. Report to CFO by May 9.
+  • Drive OPP-1008 (Enterprise National Verbal Commit, ~$810,000 ACV) to
+    executed contract by May 16; confirm paperwork status and clear any legal
+    or procurement blockers this week.
+  • Require live rep updates on OPP-1007 (Mid-Market East Negotiation,
+    ~$486,000 ACV) and OPP-1003 (Enterprise East Proposal, ~$740,000 ACV, 2
+    deals at risk) before May 4 — both carry May 16 and May 23 close targets.
+  • Resolve CRM data items: correct OPP-1005 stage label, populate OPP-1010
+    close date, and confirm the pipeline export timestamp convention so future
+    BVR packs reflect point-in-time data.
